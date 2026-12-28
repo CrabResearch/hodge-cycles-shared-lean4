@@ -1,6 +1,6 @@
 name = "hodge_cycles_shared"
 version = "0.1.0"
-defaultTargets = ["HodgeShared", "Specs", "HodgeLean", "Proofs"]
+defaultTargets = ["HodgeShared", "Specs", "HodgeLean", "ProofsShared"]
 
 [leanOptions]
 pp.unicode.fun = true
@@ -29,5 +29,7 @@ name = "Specs"
 weakLeanArgs = ["--trust=0"]
 
 [[lean_lib]]
-name = "Proofs"
+name = "ProofsShared"
+roots = ["Proofs.Shared"]
+globs = ["Proofs.Shared.+"]
 weakLeanArgs = ["--trust=0"]
